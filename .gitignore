@@ -1,0 +1,21 @@
+# Godot-generated editor data and exports
+.godot/
+/.mono/
+/.export/
+/build/
+
+# Android/Gradle build outputs and generated AAR templates
+/android/build/.gradle/
+/android/build/build/
+/android/build/libs/
+
+# Local IDE state and credentials
+/.vs/
+/.env
+
+# Exported packages and signatures
+*.apk
+*.aab
+*.exe
+*.idsig
+

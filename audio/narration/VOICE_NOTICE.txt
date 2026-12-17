@@ -1,0 +1,14 @@
+These Indonesian narration WAVs were generated locally with Piper using
+the id_ID-news_tts-medium voice (22,050 Hz, mono).
+
+Voice model card:
+https://huggingface.co/rhasspy/piper-voices/tree/main/id/id_ID/news_tts/medium
+
+The model card says the voice was fine-tuned from the U.S. English Lessac
+medium voice. Piper's licensing guide notes that Lessac's source corpus limits
+use to research and speech-technology exploration and excludes commercial use.
+These generated assets are for non-commercial use only unless separate rights
+are obtained. The model weights are not included in this project.
+
+Piper voice licensing guide:
+https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md

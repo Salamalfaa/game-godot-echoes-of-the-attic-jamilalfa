@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="room" x2="0" y2="1">
+      <stop offset="0" stop-color="#201d2b"/>
+      <stop offset="0.55" stop-color="#14131f"/>
+      <stop offset="1" stop-color="#090b14"/>
+    </linearGradient>
+    <linearGradient id="floor" x2="0" y2="1">
+      <stop stop-color="#29212a"/>
+      <stop offset="1" stop-color="#090a11"/>
+    </linearGradient>
+    <linearGradient id="beam" x2="1" y2="1">
+      <stop stop-color="#59433c"/>
+      <stop offset="0.5" stop-color="#30252c"/>
+      <stop offset="1" stop-color="#171722"/>
+    </linearGradient>
+    <radialGradient id="moonlight">
+      <stop stop-color="#f4dfb5" stop-opacity="0.64"/>
+      <stop offset="0.25" stop-color="#c9b7d8" stop-opacity="0.23"/>
+      <stop offset="1" stop-color="#80779f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lantern">
+      <stop stop-color="#f5ca82" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#e3a75f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x2="0.75" y2="1">
+      <stop stop-color="#94a0b7" stop-opacity="0.65"/>
+      <stop offset="0.48" stop-color="#645d78" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#29283a" stop-opacity="0.9"/>
+    </linearGradient>
+    <clipPath id="window">
+      <path d="M1268 512V302a204 204 0 0 1 408 0v210z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#room)"/>
+  <ellipse cx="1510" cy="375" rx="620" ry="530" fill="url(#moonlight)"/>
+
+  <!-- Attic roof and old timber frame -->
+  <path d="M0 0h1920v148l-310 114-247-102-282 143-290-102-260 117L0 182z" fill="#191823"/>
+  <path d="M0 174 520 25l210 89L0 300z" fill="url(#beam)" opacity=".78"/>
+  <path d="m620 108 345 144 285-149 210 106-273 98-230-106-315 153-171-76z" fill="#342832" opacity=".77"/>
+  <path d="M0 187 488 43M0 252 602 78M609 123l297 124M1261 110l220 105M1480 226l278-106" fill="none" stroke="#8c6851" stroke-opacity=".28" stroke-width="12"/>
+  <path d="M0 330h1920v279H0z" fill="#171722" opacity=".62"/>
+  <path d="M0 354h1920M0 594h1920" fill="none" stroke="#8e715b" stroke-opacity=".2" stroke-width="3"/>
+  <path d="M100 354v240m480-240v240m480-240v240m480-240v240" fill="none" stroke="#75604f" stroke-opacity=".13" stroke-width="3"/>
+
+  <!-- Moonlit dormer window -->
+  <ellipse cx="1472" cy="351" rx="360" ry="390" fill="url(#moonlight)" opacity=".68"/>
+  <path d="M1218 548V299a254 254 0 0 1 508 0v249z" fill="#080a12" stroke="#705b55" stroke-width="20"/>
+  <g clip-path="url(#window)">
+    <rect x="1268" y="87" width="408" height="425" fill="url(#glass)"/>
+    <circle cx="1486" cy="254" r="82" fill="#e7d4b5" opacity=".74"/>
+    <circle cx="1518" cy="230" r="80" fill="#85849b" opacity=".72"/>
+    <path d="M1250 430q100-85 180-5t185-8 115 26v100h-480z" fill="#303441"/>
+    <path d="M1240 472q105-50 210 6t205-9 112 15v58h-527z" fill="#202633"/>
+    <path d="M1472 102v440m-205-226h410M1370 141l204 315m0-315-204 315" fill="none" stroke="#8f7666" stroke-opacity=".76" stroke-width="10"/>
+    <path d="M1265 488h420" fill="none" stroke="#c0a27b" stroke-opacity=".43" stroke-width="8"/>
+  </g>
+  <path d="M1205 553h535m-505 16h475" stroke="#8d7058" stroke-opacity=".76" stroke-width="8"/>
+
+  <!-- Tattered curtains and wall sconces -->
+  <path d="M1188 250q-85 75-28 186t9 194l70-40q-34-104 8-185t-8-170z" fill="#302330" opacity=".88"/>
+  <path d="M1747 247q85 75 28 186t-9 194l-70-40q34-104-8-185t8-170z" fill="#302330" opacity=".88"/>
+  <path d="M1172 241q57 38 107 8m442-8q-57 38-107 8" fill="none" stroke="#a37e68" stroke-opacity=".3" stroke-width="8"/>
+  <ellipse cx="1062" cy="520" rx="180" ry="178" fill="url(#lantern)"/>
+  <path d="M1040 542h44l-5-54h-34z" fill="#806047"/>
+  <path d="M1050 489q12-34 24 0" fill="#f2cc88"/>
+  <circle cx="1062" cy="479" r="9" fill="#ffe2a6"/>
+
+  <!-- Floorboards and scattered keepsakes -->
+  <path d="M0 609h1920v471H0z" fill="url(#floor)"/>
+  <path d="M0 675h1920M0 787h1920M0 920h1920M0 1035h1920" fill="none" stroke="#80634f" stroke-opacity=".18" stroke-width="4"/>
+  <path d="M210 609 145 1080m310-471 125 471m240-471 20 471m250-471-70 471m330-471-170 471m430-471-270 471" fill="none" stroke="#7c6050" stroke-opacity=".13" stroke-width="3"/>
+  <path d="M1360 672q150-58 296 0v125h-296z" fill="#100f18" opacity=".78"/>
+  <path d="M1384 665v-119h235v119m-222-105h208m-183 0v104m154-104v104" fill="#201a22" stroke="#725845" stroke-opacity=".52" stroke-width="9"/>
+  <path d="M1340 796h333v28h-333zm30 28v86m272-86v86" fill="#49352f"/>
+  <path d="M1420 724h130v72h-130z" fill="#37282a" stroke="#997653" stroke-opacity=".55" stroke-width="5"/>
+  <path d="M1450 744q33-34 66 0v29h-66z" fill="#b18a5e" opacity=".65"/>
+
+  <!-- Warm ember motes; the game moves accent particles over this layer -->
+  <g fill="#f2d29a">
+    <circle cx="300" cy="582" r="2" opacity=".42"/><circle cx="507" cy="438" r="2" opacity=".36"/>
+    <circle cx="737" cy="613" r="3" opacity=".28"/><circle cx="900" cy="365" r="2" opacity=".36"/>
+    <circle cx="1120" cy="307" r="2" opacity=".35"/><circle cx="1792" cy="605" r="3" opacity=".32"/>
+    <circle cx="1690" cy="757" r="2" opacity=".44"/><circle cx="830" cy="791" r="2" opacity=".25"/>
+  </g>
+
+  <!-- Subtle storybook edgework -->
+  <path d="M28 28h1864v1024H28z" fill="none" stroke="#c5a675" stroke-opacity=".14" stroke-width="2"/>
+  <path d="M48 80V48h32m1792 0h32v32M48 1000v32h32m1792 0h32v-32" fill="none" stroke="#d0ae7b" stroke-opacity=".35" stroke-width="3"/>
+  <rect width="1920" height="1080" fill="#080913" opacity=".2"/>
+</svg>
